@@ -6,7 +6,7 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     groups:
       octc-platform:
         patterns:
@@ -16,6 +16,10 @@ updates:
           - "*"
         exclude-patterns:
           - "@1c2c/*"
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
     ignore:
       - dependency-name: "eslint"
         update-types:
